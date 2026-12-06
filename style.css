@@ -34,7 +34,99 @@ body {
   position: fixed;
   top: 0;
   left: 0;
+  isolation: isolate;
   transition: background-color 0.3s ease;
+}
+
+.header > *:not(.light-rays) {
+  position: relative;
+  z-index: 1;
+}
+
+.light-rays {
+  --mouse-x: 50%;
+  --mouse-y: 45%;
+  --ray-angle: 180deg;
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.light-rays::before,
+.light-rays::after {
+  content: "";
+  position: absolute;
+  inset: -20% -30%;
+  pointer-events: none;
+  background:
+    conic-gradient(
+      from calc(var(--ray-angle) - 18deg) at 50% 0%,
+      transparent 0deg 3deg,
+      var(--ray-beam) 3.4deg 4.2deg,
+      transparent 4.8deg 13deg,
+      var(--ray-beam) 13.4deg 14.2deg,
+      transparent 14.8deg 23deg,
+      var(--ray-beam) 23.4deg 24.2deg,
+      transparent 24.8deg 33deg,
+      var(--ray-beam) 33.4deg 34.2deg,
+      transparent 34.8deg 360deg
+    ),
+    radial-gradient(
+      ellipse 38% 46% at var(--mouse-x) var(--mouse-y),
+      var(--ray-glow),
+      transparent 72%
+    ),
+    linear-gradient(
+      var(--ray-angle),
+      transparent 36%,
+      var(--ray-shaft) 47%,
+      transparent 57%
+    ),
+    linear-gradient(
+      calc(var(--ray-angle) + 9deg),
+      transparent 42%,
+      var(--ray-shaft) 49%,
+      transparent 55%
+    ),
+    linear-gradient(
+      calc(var(--ray-angle) - 10deg),
+      transparent 43%,
+      var(--ray-shaft) 50%,
+      transparent 56%
+    );
+  mix-blend-mode: screen;
+  opacity: 0.72;
+  filter: blur(2px);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
+}
+
+.light-rays::after {
+  inset: -15% -35%;
+  background:
+    radial-gradient(
+      ellipse 48% 34% at var(--mouse-x) var(--mouse-y),
+      var(--ray-hotspot),
+      transparent 74%
+    ),
+    linear-gradient(
+      calc(var(--ray-angle) + 3deg),
+      transparent 44%,
+      var(--ray-shaft) 49%,
+      transparent 53%
+    );
+  opacity: 0.62;
+}
+
+.light-rays--nav::before,
+.light-rays--nav::after {
+  inset: -140% -30%;
+  mask-image: linear-gradient(to bottom, #000 0%, #000 70%, transparent 100%);
+}
+
+.light-rays--nav::after {
+  inset: -100% -30%;
 }
 
 .navbar {
@@ -385,6 +477,10 @@ body {
   --accent-hover: #7df3ff;
   --logo-hi: #ffffff;
   --logo-mid: #8fe9ff;
+  --ray-glow: rgba(5, 204, 254, 0.2);
+  --ray-shaft: rgba(5, 204, 254, 0.1);
+  --ray-beam: rgba(5, 204, 254, 0.17);
+  --ray-hotspot: rgba(125, 243, 255, 0.16);
   color-scheme: dark;
 }
 
@@ -404,6 +500,10 @@ body {
   --accent-hover: #0a95c8;
   --logo-hi: #0b1b2b;
   --logo-mid: #0077a3;
+  --ray-glow: rgba(0, 119, 163, 0.13);
+  --ray-shaft: rgba(0, 119, 163, 0.075);
+  --ray-beam: rgba(0, 119, 163, 0.11);
+  --ray-hotspot: rgba(0, 119, 163, 0.1);
   color-scheme: light;
 }
 
@@ -620,6 +720,7 @@ body {
 /* ---------- HERO (center) ---------- */
 .home {
   position: relative;
+  isolation: isolate;
   min-height: 640px;
   padding: 1rem 2rem 2rem;
   display: flex;
@@ -640,6 +741,24 @@ body {
       rgba(255, 45, 111, 0.14),
       transparent 70%
     );
+}
+
+.home > :not(.light-rays) {
+  position: relative;
+  z-index: 1;
+}
+
+.home::before,
+.home::after {
+  z-index: 2;
+}
+
+.light-rays--hero::before {
+  inset: -8% -18%;
+}
+
+.light-rays--hero::after {
+  inset: -8% -22%;
 }
 
 #container,
@@ -841,6 +960,17 @@ body {
   .home {
     min-height: 0;
     padding-inline: 1rem;
+  }
+
+  .light-rays--hero::before,
+  .light-rays--hero::after {
+    opacity: 0.52;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .light-rays {
+    --ray-angle: 180deg !important;
   }
 }
 

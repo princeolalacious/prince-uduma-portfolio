@@ -12,7 +12,7 @@ const projects = [
     repo: "https://github.com/princeolalacious/meal-recipe",
   },
   {
-    title: "CineCrush: Movie Discovery App",
+    title: "CineHub: Movie Discovery App",
     summary: "Discover trending movies, filter films, and save your watchlist.",
     stack: ["React", "Vite", "Tailwind CSS"],
     hosting: "Netlify",
