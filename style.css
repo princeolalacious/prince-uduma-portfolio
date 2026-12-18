@@ -63,18 +63,18 @@ body {
   background:
     conic-gradient(
       from calc(var(--ray-angle) - 18deg) at 50% 0%,
-      transparent 0deg 3deg,
-      var(--ray-beam) 3.4deg 4.2deg,
-      transparent 4.8deg 13deg,
-      var(--ray-beam) 13.4deg 14.2deg,
-      transparent 14.8deg 23deg,
-      var(--ray-beam) 23.4deg 24.2deg,
-      transparent 24.8deg 33deg,
-      var(--ray-beam) 33.4deg 34.2deg,
-      transparent 34.8deg 360deg
+      transparent 0deg 2deg,
+      var(--ray-beam) 2.4deg 5deg,
+      transparent 5.6deg 11deg,
+      var(--ray-beam) 11.4deg 14deg,
+      transparent 14.6deg 20deg,
+      var(--ray-beam) 20.4deg 23deg,
+      transparent 23.6deg 29deg,
+      var(--ray-beam) 29.4deg 32deg,
+      transparent 32.6deg 360deg
     ),
     radial-gradient(
-      ellipse 38% 46% at var(--mouse-x) var(--mouse-y),
+      ellipse 46% 55% at var(--mouse-x) var(--mouse-y),
       var(--ray-glow),
       transparent 72%
     ),
@@ -97,7 +97,7 @@ body {
       transparent 56%
     );
   mix-blend-mode: screen;
-  opacity: 0.72;
+  opacity: 0.82;
   filter: blur(2px);
   mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
 }

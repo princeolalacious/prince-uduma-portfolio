@@ -1,5 +1,5 @@
 const followMouse = true;
-const mouseInfluence = 0.68;
+const mouseInfluence = 0.2;
 
 export function initLightRays() {
   const pointer = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -15,22 +15,25 @@ export function initLightRays() {
     region.addEventListener(
       "pointermove",
       (event) => {
-        if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
+        if (event.pointerType !== "mouse" && event.pointerType !== "pen")
+          return;
         lastPointer = event;
         if (frame) return;
 
         frame = window.requestAnimationFrame(() => {
           frame = 0;
           const bounds = region.getBoundingClientRect();
-          const x = Math.max(
+          const pointerX = Math.max(
             0,
             Math.min(1, (lastPointer.clientX - bounds.left) / bounds.width),
           );
-          const y = Math.max(
+          const pointerY = Math.max(
             0,
             Math.min(1, (lastPointer.clientY - bounds.top) / bounds.height),
           );
-          const dx = (x - 0.5) * bounds.width * mouseInfluence;
+          const x = 0.5 + (pointerX - 0.5) * mouseInfluence;
+          const y = 0.45 + (pointerY - 0.45) * mouseInfluence;
+          const dx = (x - 0.5) * bounds.width;
           const dy = Math.max(1, y * bounds.height);
           const angle = 180 - (Math.atan2(dx, dy) * 180) / Math.PI;
 

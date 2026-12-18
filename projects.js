@@ -30,6 +30,16 @@ const projects = [
     demo: "https://Planetaryfacts-grp12.netlify.app",
     repo: "https://github.com/princeolalacious/TSA-GROUP-12",
   },
+
+  {
+    title: "DevEvent",
+    summary: "discover and share tech events.",
+    stack: ["Next.js", "MongoDB", "Cloudinary", "Posthog"],
+    hosting: "Vercel",
+    image: "image/devEvent.png",
+    demo: "https://dev-events-seven-alpha.vercel.app/",
+    repo: "https://github.com/princeolalacious/dev-events",
+  },
 ];
 
 function renderProject(p, i) {
