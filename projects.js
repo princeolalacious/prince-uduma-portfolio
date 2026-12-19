@@ -4,7 +4,7 @@ const projects = [
   {
     title: "Meal Recipe Finder",
     summary:
-      "Find recipes by dish or ingredients, with filters and random discovery.",
+      "A recipe discovery application that makes finding meal ideas and exploring recipes easier. Demonstrates REST API integration, dynamic content rendering and responsive frontend development.",
     stack: ["HTML", "CSS", "JavaScript"],
     hosting: "Vercel",
     image: "image/mealrecipe.png",
@@ -13,7 +13,8 @@ const projects = [
   },
   {
     title: "CineHub: Movie Discovery App",
-    summary: "Discover trending movies, filter films, and save your watchlist.",
+    summary:
+      "A movie discovery platform that brings trending titles, movie information and trailers into one experience. Demonstrates API integration, dynamic data rendering and interactive React development.",
     stack: ["React", "Vite", "Tailwind CSS"],
     hosting: "Netlify",
     image: "image/cinecrush.png",
@@ -23,7 +24,8 @@ const projects = [
 
   {
     title: "Planetary Facts",
-    summary: "Explore and compare facts about planets across our solar system.",
+    summary:
+      "An interactive educational platform that makes planetary information easier to explore and understand. Demonstrates structured content presentation, interactive UI development and responsive design.",
     stack: ["HTML", "CSS", "JavaScript"],
     hosting: "Netlify",
     image: "image/planetary.png",
@@ -33,8 +35,9 @@ const projects = [
 
   {
     title: "DevEvent",
-    summary: "discover and share tech events.",
-    stack: ["Next.js", "MongoDB", "Cloudinary", "Posthog"],
+    summary:
+      "A developer event discovery platform that simplifies finding and exploring tech events. Demonstrates full-stack development, database integration, media management and product analytics.",
+    stack: ["Next.js", "TypeScript", "MongoDB", "Cloudinary", "Posthog"],
     hosting: "Vercel",
     image: "image/devEvent.png",
     demo: "https://dev-events-seven-alpha.vercel.app/",

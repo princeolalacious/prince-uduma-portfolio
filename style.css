@@ -1216,9 +1216,9 @@ body {
 /* ---------- ABOUT ---------- */
 .about_grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-  gap: 2rem;
-  align-items: start;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.3fr);
+  gap: 1.5rem;
+  align-items: stretch;
 }
 
 .about_text {
@@ -1236,7 +1236,32 @@ body {
 }
 
 .about_panel {
+  min-width: 0;
   border-left: 1.3px solid var(--cyan);
+}
+
+.collaboration_experience {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: var(--body-text);
+}
+
+.collaboration_experience .note {
+  line-height: inherit;
+}
+
+.collaboration_experience a {
+  color: var(--cyan);
+}
+
+.collaboration_experience > ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.collaboration_experience > ul > li + li {
+  margin-top: 0.55rem;
 }
 
 /* ---------- CONTACT ---------- */
