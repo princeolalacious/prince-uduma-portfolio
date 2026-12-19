@@ -97,8 +97,8 @@ body {
       transparent 56%
     );
   mix-blend-mode: screen;
-  opacity: 0.82;
-  filter: blur(2px);
+  opacity: 0.55;
+  filter: blur(1px);
   mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
 }
 
@@ -116,7 +116,7 @@ body {
       var(--ray-shaft) 49%,
       transparent 53%
     );
-  opacity: 0.62;
+  opacity: 0.4;
 }
 
 .light-rays--nav::before,
@@ -477,10 +477,10 @@ body {
   --accent-hover: #7df3ff;
   --logo-hi: #ffffff;
   --logo-mid: #8fe9ff;
-  --ray-glow: rgba(5, 204, 254, 0.2);
-  --ray-shaft: rgba(5, 204, 254, 0.1);
-  --ray-beam: rgba(5, 204, 254, 0.17);
-  --ray-hotspot: rgba(125, 243, 255, 0.16);
+  --ray-glow: rgba(5, 204, 254, 0.13);
+  --ray-shaft: rgba(5, 204, 254, 0.07);
+  --ray-beam: rgba(5, 204, 254, 0.12);
+  --ray-hotspot: rgba(125, 243, 255, 0.1);
   color-scheme: dark;
 }
 
@@ -500,10 +500,10 @@ body {
   --accent-hover: #0a95c8;
   --logo-hi: #0b1b2b;
   --logo-mid: #0077a3;
-  --ray-glow: rgba(0, 119, 163, 0.13);
-  --ray-shaft: rgba(0, 119, 163, 0.075);
-  --ray-beam: rgba(0, 119, 163, 0.11);
-  --ray-hotspot: rgba(0, 119, 163, 0.1);
+  --ray-glow: rgba(0, 119, 163, 0.08);
+  --ray-shaft: rgba(0, 119, 163, 0.05);
+  --ray-beam: rgba(0, 119, 163, 0.07);
+  --ray-hotspot: rgba(0, 119, 163, 0.06);
   color-scheme: light;
 }
 
@@ -732,13 +732,13 @@ body {
   border: 1px solid var(--line);
   background:
     radial-gradient(
-      ellipse 55% 45% at 50% 52%,
-      rgba(5, 204, 254, 0.16),
+      ellipse 45% 38% at 50% 52%,
+      rgba(5, 204, 254, 0.08),
       transparent 70%
     ),
     radial-gradient(
-      ellipse 60% 30% at 50% 100%,
-      rgba(255, 45, 111, 0.14),
+      ellipse 50% 25% at 50% 100%,
+      rgba(255, 45, 111, 0.07),
       transparent 70%
     );
 }
@@ -754,11 +754,15 @@ body {
 }
 
 .light-rays--hero::before {
-  inset: -8% -18%;
+  inset: 0 -18% auto;
+  height: 120px;
+  opacity: 0.4;
 }
 
 .light-rays--hero::after {
-  inset: -8% -22%;
+  inset: 0 -22% auto;
+  height: 120px;
+  opacity: 0.3;
 }
 
 #container,
@@ -931,6 +935,21 @@ body {
 }
 
 @media (min-width: 1101px) {
+  .hud {
+    align-items: stretch;
+  }
+
+  .home {
+    min-height: 0;
+    padding: 0.75rem 1rem;
+    gap: 0.75rem;
+  }
+
+  #container,
+  #hero_container {
+    gap: 1rem;
+  }
+
   #leftsidebar {
     align-self: stretch;
     justify-content: flex-start;
@@ -964,7 +983,7 @@ body {
 
   .light-rays--hero::before,
   .light-rays--hero::after {
-    opacity: 0.52;
+    opacity: 0.28;
   }
 }
 
