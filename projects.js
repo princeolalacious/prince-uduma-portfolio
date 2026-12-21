@@ -4,7 +4,7 @@ const projects = [
   {
     title: "Meal Recipe Finder",
     summary:
-      "A recipe discovery application that makes finding meal ideas and exploring recipes easier. Demonstrates REST API integration, dynamic content rendering and responsive frontend development.",
+      "A recipe finder that helps people decide what to cook by dish, ingredient or category, or with a 'Surprise me' random pick. Integrates TheMealDB API, with live recipe search, a food news feed and email signup. Built with HTML, CSS and JavaScript.",
     stack: ["HTML", "CSS", "JavaScript"],
     hosting: "Vercel",
     image: "image/mealrecipe.png",
@@ -14,7 +14,7 @@ const projects = [
   {
     title: "CineHub: Movie Discovery App",
     summary:
-      "A movie discovery platform that brings trending titles, movie information and trailers into one experience. Demonstrates API integration, dynamic data rendering and interactive React development.",
+      "A movie discovery app for finding trending films, watching trailers and tracking box office hits. Features real-time search by title or actor, genre/year/rating filters, and a personal favorites watchlist. Built with React (Vite), Tailwind CSS and the TMDB API.",
     stack: ["React", "Vite", "Tailwind CSS"],
     hosting: "Netlify",
     image: "image/cinecrush.png",
@@ -25,7 +25,7 @@ const projects = [
   {
     title: "Planetary Facts",
     summary:
-      "An interactive educational platform that makes planetary information easier to explore and understand. Demonstrates structured content presentation, interactive UI development and responsive design.",
+      "A responsive, NASA-sourced reference for comparing planets in our solar system, with search and Theme switch mode. Built collaboratively by an 11-member TSA Frontend Academy team using Git/GitHub.",
     stack: ["HTML", "CSS", "JavaScript"],
     hosting: "Netlify",
     image: "image/planetary.png",
@@ -36,7 +36,7 @@ const projects = [
   {
     title: "DevEvent",
     summary:
-      "A developer event discovery platform that simplifies finding and exploring tech events. Demonstrates full-stack development, database integration, media management and product/user analytics.",
+      "A hub for discovering and submitting tech events. Solves the problem of scattered hackathon, meetup and conference listings by bringing them into one searchable place, with a community event submission form. Built with Next.js, using the Confs.tech open dataset.",
     stack: ["Next.js", "TypeScript", "MongoDB", "Cloudinary", "Posthog"],
     hosting: "Vercel",
     image: "image/devEvent.png",
