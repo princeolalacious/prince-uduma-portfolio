@@ -36,7 +36,7 @@ const projects = [
   {
     title: "DevEvent",
     summary:
-      "A developer event discovery platform that simplifies finding and exploring tech events. Demonstrates full-stack development, database integration, media management and product analytics.",
+      "A developer event discovery platform that simplifies finding and exploring tech events. Demonstrates full-stack development, database integration, media management and product/user analytics.",
     stack: ["Next.js", "TypeScript", "MongoDB", "Cloudinary", "Posthog"],
     hosting: "Vercel",
     image: "image/devEvent.png",
