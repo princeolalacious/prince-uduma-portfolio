@@ -591,6 +591,10 @@ body {
   margin-bottom: 0.2rem;
 }
 
+.label .a11y {
+  text-transform: lowercase;
+}
+
 .value {
   font-family: "Teko", sans-serif;
   font-size: 1.1rem;
